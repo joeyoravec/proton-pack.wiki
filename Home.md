@@ -1,3 +1,13 @@
+# Obtain the parts
+
+- [Raspberry Pi Zero](http://www.microcenter.com/product/486575/zero_w)
+- [MakerSpot Proto Board](https://www.amazon.com/MakerSpot-Raspberry-Proto-Breadboard-Prototyping/dp/B01J9JEGZM/ref=sr_1_4?ie=UTF8&qid=1520815791&sr=8-4&keywords=makerspot+prototyping)
+- [Adafruit I2S bonnet](https://www.adafruit.com/product/3346)
+- M2.5 standoffs: 12mm, 15mm ([link](https://www.amazon.com/gp/product/B072N84VM3/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1))
+- 5mm LEDs: red, blue
+- Proto board 20mm x 80mm ([link](https://www.amazon.com/gp/product/B01IONQQ3Y/ref=oh_aui_detailpage_o03_s01?ie=UTF8&psc=1))
+- [Raspberry Pi Zero stacking header](https://www.amazon.com/gp/product/B075VNBD3R/ref=oh_aui_detailpage_o03_s01?ie=UTF8&psc=1)
+
 # Configuring Raspbian
 
 Install Raspbian Stretch then:

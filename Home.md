@@ -7,6 +7,8 @@
 - 5mm LEDs: red, blue
 - Proto board 20mm x 80mm ([link](https://www.amazon.com/gp/product/B01IONQQ3Y/ref=oh_aui_detailpage_o03_s01?ie=UTF8&psc=1))
 - [Raspberry Pi Zero stacking header](https://www.amazon.com/gp/product/B075VNBD3R/ref=oh_aui_detailpage_o03_s01?ie=UTF8&psc=1)
+- [NTE 54-394 pushbutton](http://www.microcenter.com/product/392764/Pushbutton_Off-On_SPDT_Momentary_Switch)
+- [NTE 54-395 switch](http://www.microcenter.com/product/422396/Subminiature_Bat_Handle_Toggle_Switch)
 
 # Configuring Raspbian
 

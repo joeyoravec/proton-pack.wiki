@@ -33,7 +33,7 @@ raspi-config
 | Cyclotron | 11 | 12 |  |
 | Fire | 13 | 14 | GND |
 | Theme | 15 | 16 | Switch |
-|  | 17 | 18 |  |
+| 3.3v | 17 | 18 |  |
 |  | 19 | 20 | GND |
 |  | 21 | 22 |  |
 |  | 23 | 24 |  |

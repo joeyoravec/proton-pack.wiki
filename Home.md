@@ -12,7 +12,21 @@
 
 # Configuring Raspbian
 
-Install Raspbian Stretch then:
+Install Raspbian Stretch then
+
+1. On a DOS machine `touch ssh` to enable ssh
+2. On a DOS machine edit `wpa_suplicant.conf` with Unix-style line endings to specify the WiFi access point
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+network={
+    ssid="YOUR_NETWORK_NAME"
+    psk="YOUR_PASSWORD"
+    key_mgmt=WPA-PSK
+}
+```
+
+3. Boot the Pi, then login with `ssh pi@raspberrypi.local` to setup the software
 
 ```
 sudo apt-get install pygame

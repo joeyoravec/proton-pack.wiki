@@ -14,8 +14,8 @@
 
 Install Raspbian Stretch then
 
-1. On a DOS machine `touch ssh` to enable ssh
-2. On a DOS machine edit `wpa_suplicant.conf` with Unix-style line endings to specify the WiFi access point
+1. On the DOS filesystem `touch ssh` to enable ssh
+2. On the DOS filesystem edit `wpa_suplicant.conf` with Unix-style line endings to specify the WiFi access point
 
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev

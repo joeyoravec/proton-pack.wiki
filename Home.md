@@ -37,6 +37,8 @@ pip install transitions
 raspi-config
 ```
 
+4. Setup the i2s adafruit board
+
 # Soldering everything together
 
 | Signal | Pin | Pin | Signal |

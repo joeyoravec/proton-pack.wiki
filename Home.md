@@ -74,3 +74,4 @@ sudo systemctl enable proton-pack.service
 # References
 
 - https://packaging.python.org/tutorials/installing-packages/
+- https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi?view=all

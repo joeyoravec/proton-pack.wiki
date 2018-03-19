@@ -70,3 +70,7 @@ raspi-config
 cp proton-pack.service /lib/systemd/system
 sudo systemctl enable proton-pack.service
 ```
+
+# References
+
+- https://packaging.python.org/tutorials/installing-packages/

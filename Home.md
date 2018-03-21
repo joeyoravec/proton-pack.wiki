@@ -60,7 +60,7 @@ raspi-config
 | Power Cell | 29 | 30 | GND |
 | Power Cell | 31 | 32 | Power Cell |
 | Power Cell | 33 | 34 | GND |
-| Power Cell | 35 | 36 | Power Cell |
+|  | 35 | 36 | Power Cell |
 | Power Cell | 37 | 38 | Power Cell |
 | GND | 39 | 40 |  |
 

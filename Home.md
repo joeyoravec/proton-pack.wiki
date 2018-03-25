@@ -80,3 +80,4 @@ sudo systemctl enable proton-pack.service
 - https://packaging.python.org/tutorials/installing-packages/
 - https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi?view=all
 - https://raspberrypi.stackexchange.com/questions/76667/debouncing-buttons-with-rpi-gpio-too-many-events-detected
+- https://learn.adafruit.com/read-only-raspberry-pi/overview

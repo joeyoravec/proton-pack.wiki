@@ -46,9 +46,9 @@ raspi-config
 | 3.3v | 1 | 2 | 5v |
 | Cyclotron | 3 | 4 | 5v |
 | Cyclotron | 5 | 6 | GND |
-| Cyclotron | 7 | 8 |  |
-| GND | 9 | 10 |  |
-| Cyclotron | 11 | 12 |  |
+| Cyclotron | 7 | 8 | UART |
+| GND | 9 | 10 | UART |
+| Cyclotron | 11 | 12 | Bonnet |
 | Fire | 13 | 14 | GND |
 | Theme | 15 | 16 | Switch |
 | 3.3v | 17 | 18 |  |
@@ -60,9 +60,9 @@ raspi-config
 | Power Cell | 29 | 30 | GND |
 | Power Cell | 31 | 32 | Power Cell |
 | Power Cell | 33 | 34 | GND |
-|  | 35 | 36 | Power Cell |
+| Bonnet | 35 | 36 | Power Cell |
 | Power Cell | 37 | 38 | Power Cell |
-| GND | 39 | 40 |  |
+| GND | 39 | 40 | Bonnet |
 
 # Making it run at startup
 

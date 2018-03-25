@@ -39,6 +39,10 @@ raspi-config
 
 4. Setup the i2s adafruit board
 
+# 3D print the brackets
+
+Download and print the cyclotron and power cell brackets: https://www.thingiverse.com/thing:2839822
+
 # Soldering everything together
 
 | Signal | Pin | Pin | Signal |
